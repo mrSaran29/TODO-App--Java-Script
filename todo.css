@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+.container{
+    background-color: #A684FF;
+    height: 570px;
+    width: 100%;
+    
+
+}
+.todo-app{
+    background-color: white;
+    height: 400px;
+    width: 400px;
+    position: absolute;
+    left: 450px;top: 100px;
+    text-align: center;
+    border: 5px;
+    border-radius: 20px;
+    box-shadow:3px 0px 0px 2px blueviolet;
+}
+.row{
+    height: 40px;
+    width: 300px;
+    background-color: #F5F5F4;
+    position: absolute;
+    left: 50px;top: 50px;
+    border: 5px;
+    border-radius: 20px;
+}
+input{
+     height: 40px;
+    width: 200px;
+    border: 5px;
+    border-radius: 20px;
+    background-color: #F5F5F4;
+    outline: none; 
+    font-size: 16px;
+}
+button{
+     height: 40px;
+    width: 80px;
+    border: 2px;
+    border-radius: 20px;
+    background-color:  #A684FF;
+    position: absolute;
+
+    
+}
+#listContainer{
+    position: absolute;
+    top: 120px;left: 70px;
+    font-size: 18px;
+    
+}
+li{
+    background-color:#A684FF;
+    width: 250px;
+    height: 40px;
+      border: 2px;
+    border-radius: 20px;
+    list-style: none;
+    margin: 5px;
+    
+}
